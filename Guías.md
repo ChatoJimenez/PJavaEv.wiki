@@ -15,7 +15,7 @@ Una vez descargado o clonado el proyecto se puede ejecutar el programa de dos ma
 Para este procedimiento, es necesario contar con el **archivo ejecutable .JAR**, de lo contrario no servirá. (Para ver el proceso de cómo crear un ejecutable [haz click aquí](https://github.com/ChatoJimenez/PJavaEv/wiki/_new#c%C3%B3mo-crear-un-archivo-jar-ejecutable).)
 1. Descomprimir el proyecto. (Hay que saber en qué ubicación lo estamos descomprimiendo para futuros pasos).
 2. Abrir la consola (**Símbolo del sistema**).
-3. Dirigirnos a la ruta en que está el ejecutable (en la carpeta "**dist**" del proyecto), por medio de comandos (**cd <Tu ruta>/dist**).
+3. Dirigirnos a la ruta en que está el ejecutable (en la carpeta "**dist**" del proyecto), por medio de comandos (**cd Tu ruta/dist**).
 4. Escribir el siguiente comando: java -jar "Evidencia.jar". Esto nos permitirá la correcta ejecución del programa, desde la consola. 
 
 ## ¿Cómo crear un archivo JAR ejecutable?
